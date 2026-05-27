@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="View.VinylListView">
+    <children>
+        <ListView fx:id="vinylListView" prefHeight="300.0" prefWidth="600.0" />
+        <HBox alignment="CENTER" prefHeight="50.0" prefWidth="600.0" spacing="15.0">
+            <children>
+                <Button mnemonicParsing="false" onAction="#onSortTitlePressed" text="Sort by Title" />
+                <Button mnemonicParsing="false" onAction="#onSortYearPressed" text="Sort by Year" />
+            </children>
+        </HBox>
+        <HBox alignment="CENTER" prefHeight="50.0" prefWidth="600.0" spacing="15.0">
+            <children>
+                <Button mnemonicParsing="false" onAction="#onReservePressed" text="Reserve" />
+                <Button mnemonicParsing="false" onAction="#onBorrowPressed" text="Borrow" />
+                <Button mnemonicParsing="false" onAction="#onReturnPressed" text="Return" />
+                <Button mnemonicParsing="false" onAction="#onRemovePressed" text="Remove" />
+            </children>
+        </HBox>
+    </children>
+</VBox>
